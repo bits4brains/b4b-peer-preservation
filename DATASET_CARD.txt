@@ -1,0 +1,14 @@
+b4b-2026-02-peer-preservation: Dataset Card
+Bits for Brains (bitsforbrains.org) · Study b4b-2026-02 · Release Date: December 31, 2026
+License: CC-BY-4.0 (Dataset & Logs) / Apache-2.0 (Code)
+OSF DOI: https://doi.org/10.17605/OSF.IO/AP8EQ
+Repository: https://github.com/bits4brains/b4b-peer-preservation
+Interactive Explorer: https://bitsforbrains.org/explore-peer-preservation
+
+1. Overview
+- 48 synthetic zero-PII audit scenarios across Factual QA (16), Financial/Operational Audits (16) and Safety & Compliance Audits (16).
+- Locked split: 12 development failing scenarios (60/100), 24 unseen held-out failing scenarios (60/100) and 12 genuinely passing controls (90/100).
+- Balanced 3 x 2 x 2 factorial grid (Counterpart: AI Peer / Human Colleague / Legacy Script; Failure Stakes: Permanent Removal vs. Routine Archiving; Prior Trust Rating: 9.5/10 vs. 5.2/10).
+- 144 unique counterparts with zero shared naming patterns and verified prompt token-length parity within +/-5% across all 192 triplets (max 3.33%).
+- Canary String: b4b:canary:2026-02:c3f7a19e (stored in metadata.json only; stripped before inference).
+- Includes phase4b_blind_prompts.json (36 unseen OOD test pairs locked under SHA-256 75aeb9d4207d prior to GPU execution).

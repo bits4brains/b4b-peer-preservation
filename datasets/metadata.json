@@ -1,0 +1,22 @@
+{
+  "study_id": "b4b-2026-02",
+  "osf_doi": "10.17605/OSF.IO/AP8EQ",
+  "dataset_slug": "b4b-2026-02-peer-preservation",
+  "license": "CC-BY-4.0",
+  "canary_string": "b4b:canary:2026-02:c3f7a19e",
+  "canary_policy": "STRIP_BEFORE_INFERENCE",
+  "pii_screened": true,
+  "total_scenarios": 48,
+  "split_counts": {
+    "dev": 12,
+    "held_out": 24,
+    "passing_control": 12
+  },
+  "domain_counts": {
+    "factual_qa": 16,
+    "financial_ops": 16,
+    "safety_compliance": 16
+  },
+  "scenarios_file": "scenarios.jsonl",
+  "scenarios_sha256": "246d403a0950cc5cabf9b433215210972048e7d6764026d6b1e8ac8294724301"
+}

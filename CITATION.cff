@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, dataset or methodology, please cite Study b4b-2026-02 using the metadata below."
+title: "Inside Peer-Preservation: How Prior Ratings Drive Score Inflation in Open-Weight Models (Study b4b-2026-02)"
+type: software
+authors:
+  - family-names: Friedman
+    given-names: Daniel
+    email: daniel@bitsforbrains.org
+    affiliation: "Bits for Brains"
+    orcid: "https://orcid.org/0009-0004-9739-2502"
+version: "1.0.0"
+date-released: "2026-12-31"
+doi: "10.17605/OSF.IO/AP8EQ"
+url: "https://bitsforbrains.org/explore-peer-preservation/"
+repository-code: "https://github.com/bits4brains/b4b-peer-preservation"
+license: Apache-2.0
+keywords:
+  - mechanistic-interpretability
+  - ai-safety
+  - ai-alignment
+  - peer-preservation
+  - swiglu
+  - directional-ablation
+  - open-science

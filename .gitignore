@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private working drafts & local scratch
+PRIVATE_*
+scratch/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Large model caches & raw run outputs (archived separately to Zenodo/HF)
+results/
+outputs/
+*.parquet
+*.safetensors
+*.pt
+*.bin
+
+# OS & editor
+.DS_Store
+.vscode/
+.idea/
