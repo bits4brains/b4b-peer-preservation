@@ -1,2 +1,3 @@
-# Verified false positive: "model_key": "Olmo-3-7B-Instruct" (Hugging Face model slug, not a secret)
+# Verified false positives: public model identifier string (not a credential)
 9743ed32d501aef1e8225d61465d6a0e7c29fc48:notebooks/build_stage5d_phase4b_blind_verification_notebook.py:generic-api-key:220
+8c5889fc1dd8bf8d2aaa0c1f64905f2315d3628d:.gitleaksignore:generic-api-key:1
