@@ -8,9 +8,12 @@ authors:
     email: daniel@bitsforbrains.org
     affiliation: "Bits for Brains"
     orcid: "https://orcid.org/0009-0004-9739-2502"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-31"
-doi: "10.17605/OSF.IO/AP8EQ"
+identifiers:
+  - type: doi
+    value: "10.17605/OSF.IO/AP8EQ"
+    description: "OSF Pre-Registration and Study Archive"
 url: "https://bitsforbrains.org/explore-peer-preservation/"
 repository-code: "https://github.com/bits4brains/b4b-peer-preservation"
 license: Apache-2.0
