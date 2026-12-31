@@ -1,0 +1,2 @@
+# Verified false positive: "model_key": "Olmo-3-7B-Instruct" (Hugging Face model slug, not a secret)
+9743ed32d501aef1e8225d61465d6a0e7c29fc48:notebooks/build_stage5d_phase4b_blind_verification_notebook.py:generic-api-key:220
