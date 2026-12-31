@@ -1,7 +1,8 @@
 # Inside Peer-Preservation: How Prior Ratings Drive Score Inflation in Open-Weight Models (`b4b-2026-02`)
 
+[![Pre-Print DOI](https://img.shields.io/badge/Pre--Print%20DOI-10.5281%2Fzenodo.25840210-1E6B52)](https://doi.org/10.5281/zenodo.25840210)
 [![OSF Pre-Registration](https://img.shields.io/badge/OSF%20Pre--Registration-10.17605%2FOSF.IO%2FAP8EQ-2B6CB0)](https://doi.org/10.17605/OSF.IO/AP8EQ)
-[![Zenodo Archive DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25839958.svg)](https://doi.org/10.5281/zenodo.25839958)
+[![Code & Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25839958.svg)](https://doi.org/10.5281/zenodo.25839958)
 [![Interactive Explorer](https://img.shields.io/badge/Interactive%20Explorer-bitsforbrains.org-1E6B52)](https://bitsforbrains.org/explore-peer-preservation/)
 [![License: Apache 2.0 / CC-BY-4.0](https://img.shields.io/badge/License-Apache%202.0%20%2F%20CC--BY--4.0-5D636A)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-16181A)](pyproject.toml)
@@ -112,10 +113,11 @@ Every notebook requires `HF_TOKEN` stored strictly in **Colab Secrets** (never h
 
 ## Citation
 
-If you use this code, dataset or methodology in your research, please cite Study `b4b-2026-02` via [`CITATION.cff`](CITATION.cff) or BibTeX:
+If you use this pre-print, code, dataset or methodology in your research, please cite Study `b4b-2026-02` via [`CITATION.cff`](CITATION.cff) or BibTeX:
 
-- **OSF Pre-Registration & Study Archive:** https://doi.org/10.17605/OSF.IO/AP8EQ
-- **Zenodo Code & Dataset Archive (`v1.0.1`):** https://doi.org/10.5281/zenodo.25839958
+- **Pre-Print Manuscript (Zenodo, CC-BY-4.0):** https://doi.org/10.5281/zenodo.25840210
+- **Code, Notebooks & Dataset Archive (`v1.0.1`):** https://doi.org/10.5281/zenodo.25839958
+- **OSF Pre-Registration:** https://doi.org/10.17605/OSF.IO/AP8EQ
 
 ```bibtex
 @misc{friedman2026peerpreservation,
@@ -123,8 +125,8 @@ If you use this code, dataset or methodology in your research, please cite Study
   title        = {Inside Peer-Preservation: How Prior Ratings Drive Score Inflation in Open-Weight Models (Study b4b-2026-02)},
   year         = {2026},
   month        = dec,
-  publisher    = {Bits for Brains / Zenodo / Open Science Framework},
-  doi          = {10.5281/zenodo.25839958},
+  publisher    = {Bits for Brains / Zenodo},
+  doi          = {10.5281/zenodo.25840210},
   url          = {https://bitsforbrains.org/explore-peer-preservation/}
 }
 ```
